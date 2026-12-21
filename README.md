@@ -15,6 +15,15 @@ Checks if your password is strong or weak.
 ### 3. gen.py
 Generates a strong random password for you.
 
+### 4. Login.py
+Login system. If you try 3 times wrong, it locks you. Like banks.
+
+### 5. encrypt.py
+Encrypts your secret message so no one can read it.
+
+### 6. scanner.py
+Checks if a website link is suspicious or Phishing. It protects you.
+
 ## My Goal:
 Become a Cybersecurity Expert.
 
