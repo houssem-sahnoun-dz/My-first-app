@@ -21,8 +21,17 @@ Login system. If you try 3 times wrong, it locks you. Like banks.
 ### 5. encrypt.py
 Encrypts your secret message so no one can read it.
 
-### 6. scanner.py
+### 6. decrypt.py
+Unlocks the secret message. It turns it back to normal.
+
+### 7. scanner.py
 Checks if a website link is suspicious or Phishing. It protects you.
+
+### 8. cracker.py
+Tests if your password is in the common weak list. Shows how fast it can be cracked.
+
+### 9. vault.py
+Password Vault. Saves your passwords and hides them with **** so no one can see them.
 
 ## My Goal:
 Become a Cybersecurity Expert.
